@@ -1,0 +1,24 @@
+
+public class TwoSum {
+
+    public static int[] twoSum(int[] nums, int target) {
+        for (int i = 0; i < nums.length; i++) {
+            for (int j = i + 1; j < nums.length; j++) {
+                if (nums[i] + nums[j] == target) {
+                    return new int[] { i, j };
+                }
+            }
+        }
+        return new int[] { -1, -1 };
+    }
+
+    public static void main(String[] args) {
+        int[] arr = { 1, 2, 3, 4, 5, 6, 7 };
+        int target = 8;
+
+        int[] result = twoSum(arr, target);
+
+        System.out.println("Indices: " + result[0] + ", " + result[1]);
+        System.out.println("Values:  " + arr[result[0]] + ", " + arr[result[1]]);
+    }
+}

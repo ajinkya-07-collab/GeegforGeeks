@@ -1,4 +1,3 @@
-package GeekforGeeks.Arrays;
 
 import java.util.Arrays;
 

@@ -1,4 +1,3 @@
-package GeekforGeeks.Arrays;
 
 public class Sum_Max_Min {
     public static void main(String[] args) {

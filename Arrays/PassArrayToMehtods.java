@@ -1,4 +1,3 @@
-package GeekforGeeks.Arrays;
 
 public class PassArrayToMehtods {
 
