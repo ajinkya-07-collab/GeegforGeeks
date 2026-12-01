@@ -3,8 +3,6 @@ package ArrayList;
 
 //3 pointer technique i,j,k
 
-import java.util.ArrayList;
-
 public class Merge2SortedArray {
 
     public static void main(String[] args) {
